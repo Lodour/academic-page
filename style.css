@@ -150,10 +150,6 @@ a:focus-visible {
   text-decoration: none;
 }
 
-.site-nav .nav-home {
-  color: var(--accent);
-}
-
 /* Hero / About */
 .hero {
   display: grid;
@@ -566,10 +562,6 @@ details.bibtex pre {
     padding: 0 1.1rem 3rem;
   }
 
-  .site-nav {
-    justify-content: flex-start;
-  }
-
   .hero {
     grid-template-columns: 1fr;
     padding: 1.75rem 0 1.75rem;
@@ -594,6 +586,12 @@ details.bibtex pre {
 
   .pub-badge {
     margin-bottom: 0.2rem;
+  }
+}
+
+@media (max-width: 23rem) {
+  .site-nav {
+    column-gap: 0.5rem;
   }
 }
 
